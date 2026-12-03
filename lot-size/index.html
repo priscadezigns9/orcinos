@@ -184,6 +184,12 @@ html,.rulesDrawer{scrollbar-color:#fa699e #ffe7f0}html::-webkit-scrollbar-track,
 @media(max-width:540px){main>.panel{padding:4px}.panel,.workflowStack>.accountSetupPanel,.workflowStack>.workbench>.setupCard,.workflowStack>.workbench>.setup2Panel{box-shadow:4px 4px 9px #dbbac8,-4px -4px 9px #fffaff}}
 
 .workflowStack>.workbench>.setupCard .miniResult,.workflowStack>.workbench>.setup2Panel .setup2Result{border-left:4px solid #4add82!important}
+/* Make the palette green obvious in the calculator's computed values. */
+#lots,#setup2Lots{color:#176b3c!important;text-shadow:0 1px 0 #ffffff!important}
+#distance,#takeProfit,#estimate,#setup2Distance,#setup2Target,#setup2Estimate{color:#176b3c!important}
+#lots,#setup2Lots{border-bottom:4px solid #4add82;width:max-content;max-width:100%;padding:0 6px 2px 0}
+.workflowStack>.workbench>.setupCard .miniResult,.workflowStack>.workbench>.setup2Panel .setup2Result{border-left:7px solid #4add82!important}
+
 </style></head><body><main>
 <div class="eyebrow">Account-specific · position sizing</div><h1>Lot size calculator</h1><p class="intro">Pick the account and instrument. Screenshot-based lot steps, commissions and swap quotes fill automatically when available. Enter trade prices and risk. For non-USD profit currencies, the calculator converts pip value to USD. CHF/JPY uses an automatically loaded daily USD/JPY reference rate; enter your MT5 quote to override it for a closer estimate.</p>
 <section class="panel">
