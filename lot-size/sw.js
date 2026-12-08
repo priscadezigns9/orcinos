@@ -1,4 +1,4 @@
-const CACHE='lot-size-v89';
+const CACHE='lot-size-v90';
 const FILES=['./','./index.html','./manifest.webmanifest?v=81','./icon-192-v81.png','./icon-512-v81.png','./apple-touch-icon-v81.png'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key.startsWith('lot-size-')&&key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim())));
