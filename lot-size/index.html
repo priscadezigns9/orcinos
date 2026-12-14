@@ -269,7 +269,8 @@ body[data-theme="dark"],body[data-theme="dark"] .rulesDrawer{scrollbar-color:#fa
 
 const $=id=>document.getElementById(id);
 const instant={
- 'USD/CAD':{unit:.0001,step:.01,max:40,commission:7,swapL:-2.6,swapS:-8.04,note:'Instant screenshot: contract size 100,000; minimum/step 0.01; max 40 lots; $7 USD commission per lot on in-deals; swap points; Wednesday rollover ×3.'}
+ 'USD/CAD':{unit:.0001,step:.01,max:40,commission:7,swapL:-2.6,swapS:-8.04,note:'Instant screenshot: contract size 100,000; minimum/step 0.01; max 40 lots; $7 USD commission per lot on in-deals; swap points; Wednesday rollover ×3.'},
+ 'GBP/USD':{unit:.0001,step:.01,max:40,pipValue:10,commission:7,swapL:-17.13,swapS:-2.977,note:'FundedNext Stellar Instant GBPUSD: FundedNext instrument data reports a 100,000 contract, $7 commission per lot and swaps of −17.13 long / −2.977 short. A $10 pip value per standard lot follows from the USD quote. Minimum/step 0.01 and maximum 40 lots are assumed from the existing Instant profile; confirm GBPUSD volume limits in MT5. Swap values can change; check MT5 before holding overnight.'}
 };
 const competition={
  'AUD/USD':{unit:.0001,step:.01,max:5,pipValue:10,commission:3,note:'Competition screenshot: contract 100,000; lot step 0.01; max 5; $3 USD commission per lot on out-deals.'},
