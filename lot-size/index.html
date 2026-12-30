@@ -327,7 +327,7 @@ const availabilityAccounts=[['instant10','FundedNext Instant · $10K'],['competi
 // HERO GBP/USD specifications verified from user-provided MT5 screenshots on 2026-12-29.
 const pendingSpecs={ 'SPX500':['competition'],'CHF/JPY':['goatInstantPremium'],'AUD/USD':[],'EUR/GBP':[],'USD/CAD':[] };
 function instrumentMap(key){return key==='instant10'?instant:key==='competition'?competition:key==='mavenInstant'?mavenInstant:key==='maven2step'?mavenStandard2Step:key==='mavenInstant50'?mavenInstant50:key==='goatInstant'?goatInstant:key==='goatInstantPremium'?goatInstantPremium:Object.fromEntries(exness.map(x=>[x,{}]))}
-const selectedPairsByAccount={mavenInstant50:['AUD/USD','GBP/USD'],goatInstantPremium:['EUR/GBP','AUD/USD','USD/CAD'],goatInstant:['GBP/USD','USD/CAD'],mavenInstant:['USD/CAD','EUR/GBP','GBP/USD']};
+const selectedPairsByAccount={mavenInstant50:['AUD/USD','GBP/USD'],goatInstantPremium:['EUR/GBP','AUD/USD','USD/CAD'],goatInstant:['GBP/USD','USD/CAD'],mavenInstant:['EUR/GBP','GBP/USD']};
 const pausedPairs={ 'EUR/GBP':'Paused: daily chart ranging. Do not select until the user says otherwise.' };
 function pairIsPaused(name){return Object.prototype.hasOwnProperty.call(pausedPairs,name)}
 function setPausedOptionState(sel){[...sel.options].forEach(o=>{if(pairIsPaused(o.value)){o.disabled=true;o.textContent='EUR/GBP — paused (daily ranging)';o.title=pausedPairs[o.value]}})}
